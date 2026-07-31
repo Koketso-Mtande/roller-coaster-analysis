@@ -45,4 +45,4 @@ Exploratory Data Analysis (EDA) of over 1,000 roller coasters using Python, Pand
 - Build a recommendation system for coaster enthusiasts
 
 ## Connect with Me
-[Add your LinkedIn or Twitter link here]
+www.linkedin.com/in/koketso-mtande-aaba5920a
